@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Just DL</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Thu, 24 Sep 2026 18:17:08 +0200</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/gvllom/JustDL/releases/download/v1.1/JustDL-1.1.zip" length="1222061" type="application/octet-stream" sparkle:edSignature="xMEDDf2ghyu5+jhUarFZswtx1tx2zaQEWCR0zbmnwoj/kAVXlGQg/Ave9+Ne3OD5nZXV1V38jd9R9XzHbMpaDw=="/>
+        </item>
+    </channel>
+</rss>
